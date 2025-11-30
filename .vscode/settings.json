@@ -2,7 +2,7 @@
   "python.analysis.inlayHints.functionReturnTypes": true,
   "python.analysis.inlayHints.variableTypes": true,
   "python.defaultInterpreterPath": ".venv/bin/python",
-  "python.languageServer": "Pylance",
+  "python.languageServer": "Jedi",
   "ruff.nativeServer": "on",
   "[python]": {
     "editor.formatOnSave": true,
